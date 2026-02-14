@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portal de Jogos</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #121212; color: white; margin: 0; padding: 20px; }
+        h1 { text-align: center; color: #00dbde; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px; }
+        .card { background: #1e1e1e; border-radius: 15px; overflow: hidden; transition: 0.3s; border: 1px solid #333; text-align: center; }
+        .card:hover { transform: scale(1.05); border-color: #00dbde; }
+        .card img { width: 100%; height: 150px; object-fit: cover; }
+        .card h3 { margin: 15px 0; }
+        .btn { display: inline-block; padding: 10px 20px; background: #00dbde; color: black; text-decoration: none; border-radius: 5px; margin-bottom: 15px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>🎮 Game Station Gold</h1>
+    
+    <div class="grid">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150" alt="Capa do Jogo">
+            <h3>Nome do Jogo 1</h3>
+            <a href="jogo1/index.html" class="btn">JOGAR</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150" alt="Capa do Jogo">
+            <h3>Nome do Jogo 2</h3>
+            <a href="jogo2/index.html" class="btn">JOGAR</a>
+        </div>
+    </div>
+
+</body>
+</html>
